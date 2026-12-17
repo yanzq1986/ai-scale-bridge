@@ -1,0 +1,11 @@
+# AI Scale Bridge 运行依赖
+# 建议 Python 3.8（与绿色部署包一致，兼容 Windows 7）；3.8 ~ 3.11 均可。
+# 安装：pip install -r requirements.txt
+# 国内网络可加镜像：pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+paddlepaddle==2.6.2          # CPU 推理引擎
+opencv-python==4.10.0.84     # 摄像头采集与图像处理
+numpy==1.24.4                # 特征向量检索（不依赖 faiss，避免 OpenMP 冲突）
+websockets==12.0             # WebSocket 服务端
+pyserial==3.5                # 串口电子秤
+PyYAML==6.0.2                # 解析 PaddleClas 推理配置
